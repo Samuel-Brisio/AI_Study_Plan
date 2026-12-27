@@ -118,7 +118,7 @@ The URLs below were located or checked through web research on December 24, 2026
 | Material | Type | What to Learn | Estimated Time | Time Spent | Completed |
 |---|---|---|---|---|---|
 | [The Illustrated Transformer — Jay Alammar](https://jalammar.github.io/illustrated-transformer/) | Conceptual blog post | Attention, encoder, and decoder; selective review | 25 min | 1 hour | :white_check_mark: |
-| [The Illustrated GPT-2 — Jay Alammar](https://jalammar.github.io/illustrated-gpt2/) | Conceptual blog post | Decoder-only architecture, token-by-token generation, masking, and differences from BERT | 35 min | | |
+| [The Illustrated GPT-2 — Jay Alammar](https://jalammar.github.io/illustrated-gpt2/) | Conceptual blog post | Decoder-only architecture, token-by-token generation, masking, and differences from BERT | 35 min | 1 hour | :white_check_mark: |
 | [Illustrating RLHF — Hugging Face](https://huggingface.co/blog/rlhf) | Conceptual blog post | Pre-training, supervised fine-tuning, and alignment; no RLHF implementation required | 20 min | | |
 | [KV Cache Quantization — Hugging Face](https://huggingface.co/blog/kv-cache-quantization) | Technical blog post | Why attention caching and quantization affect memory usage and latency | 15 min | | |
 | [Generation Strategies — Hugging Face](https://huggingface.co/docs/transformers/generation_strategies) | Conceptual guide/documentation | Greedy decoding and sampling; experiment with parameters without copying outdated examples | 25 min | | |
