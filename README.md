@@ -119,7 +119,7 @@ The URLs below were located or checked through web research on December 24, 2026
 |---|---|---|---|---|---|
 | [The Illustrated Transformer — Jay Alammar](https://jalammar.github.io/illustrated-transformer/) | Conceptual blog post | Attention, encoder, and decoder; selective review | 25 min | 1 hour | :white_check_mark: |
 | [The Illustrated GPT-2 — Jay Alammar](https://jalammar.github.io/illustrated-gpt2/) | Conceptual blog post | Decoder-only architecture, token-by-token generation, masking, and differences from BERT | 35 min | 1 hour | :white_check_mark: |
-| [Illustrating RLHF — Hugging Face](https://huggingface.co/blog/rlhf) | Conceptual blog post | Pre-training, supervised fine-tuning, and alignment; no RLHF implementation required | 20 min | | |
+| [Illustrating RLHF — Hugging Face](https://huggingface.co/blog/rlhf) | Conceptual blog post | Pre-training, supervised fine-tuning, and alignment; no RLHF implementation required | 20 min | 40 min | :white_check_mark: |
 | [KV Cache Quantization — Hugging Face](https://huggingface.co/blog/kv-cache-quantization) | Technical blog post | Why attention caching and quantization affect memory usage and latency | 15 min | | |
 | [Generation Strategies — Hugging Face](https://huggingface.co/docs/transformers/generation_strategies) | Conceptual guide/documentation | Greedy decoding and sampling; experiment with parameters without copying outdated examples | 25 min | | |
 | [Introducing Structured Outputs — OpenAI](https://openai.com/index/introducing-structured-outputs-in-the-api/) | Technical post | JSON Schema, structured output, and the difference between syntax and semantics | 20 min | | |
