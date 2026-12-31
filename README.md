@@ -1,6 +1,6 @@
 # Study Plan — Generative AI, LLMs, and RAG
 
-**Version 1.4 | December 24, 2026 | Career Intelligence Assistant — CPU-first, R$ 0 additional budget, employability routine, and flexible hosting**
+**Version 1.5 | December 30, 2026 | Career Intelligence Assistant — CPU-first, R$ 0 additional budget, tests from Week 1, and flexible hosting**
 
 ## 1. Objectives
 
@@ -19,48 +19,49 @@ By the end of the plan, the learner should be able to:
 
 **Professional motivation:** In the previous sample of 12 AI job postings analyzed on December 21, 2026, 9 mentioned LLMs/GenAI, 9 mentioned APIs, 6 mentioned agents, 5 mentioned SQL, and 3 mentioned RAG as key requirements. These are historical figures mentioned in version 1.1, not the result of a new audit of the spreadsheet. The sample is small and targeted at the user's profile; it is not representative of the job market. The expanded scope broadens the demonstration of skills without replacing dedicated study of Power BI or large-scale data engineering.
 
-## 2. Skills Gap Assessment and Version 1.4 Coverage
+## 2. Skills This Plan Develops
 
-This section evaluates how version 1.4 of the study plan contributes to Samuel's professional development, taking into account his academic experience, technical knowledge, and career goals.
+This section evaluates how version 1.5 of the study plan contributes to Samuel's professional development, taking into account his academic experience, technical knowledge, and career goals.
 
 Unlike previous versions, this assessment considers the full scope of the **Career Intelligence Assistant**, including AI Engineering, RAG, Data Engineering, Data Science, cultural analysis, recommendation systems, optimization, and deployment.
 
-The assessment distinguishes between three aspects:
+The assessment distinguishes between two aspects:
 
-- **Current knowledge:** Skills already developed through undergraduate studies, research projects, and personal projects.
-- **Planned development:** Skills that will be studied and applied throughout the modules in version 1.4.
+- **Planned development:** Skills that will be studied and applied throughout the modules in version 1.5.
 - **Remaining gaps:** Areas that will not be covered in sufficient depth by the project and may require additional study or complementary projects.
 
 The coverage indicated represents the plan's potential for skill development, not skills that have already been acquired. For a skill to be considered consolidated, it must be implemented, tested, and its technical decisions must be explainable independently.
 
 ### 2.1 Competency Matrix and Expected Development
 
-| Competency | Current Knowledge | Coverage in v1.4 | Professional Impact | Priority |
-|---|---|---|---|---|
-| LLMs and Generative AI | Developing knowledge, with previous experience using language models | API integration, prompting, inference, structured outputs, caching, and cost control | High | P0 |
-| Embeddings and Information Retrieval | Transferable NLP experience | Embeddings, lexical and semantic search, pgvector, and hybrid search | High | P0 |
-| RAG | No complete, demonstrable project yet | Ingestion, retrieval, generation, citations, abstention, and evaluation pipelines | Very High | P0 |
-| Agents and Tool Calling | Still limited knowledge | LangGraph, SQL tools, workflows, execution control, and comparison with deterministic workflows | High | P0 |
-| SQL and Relational Modeling | SQL 2/5; experience with queries, joins, subqueries, and aggregations | PostgreSQL, CTEs, window functions, constraints, indexes, and analytical queries | High | P0 |
-| Data Engineering | Strong Python skills and experience with experimental pipelines; limited API experience | ETL, snapshots, deduplication, idempotency, lineage, and data validation | Very High | P0 |
-| NLP and Multilabel Classification | Solid NLP and Machine Learning experience at LBD | Structured extraction, skills taxonomy, normalization, and classifier evaluation | Very High | P0 |
-| Exploratory Data Analysis and Data Science | Experience with Pandas, NumPy, statistics, and visualization | Market analysis, skill frequency, co-occurrence, segmentation, and indicator interpretation | High | P0 |
-| Analysis of Stated Organizational Culture | NLP knowledge transferable from academic research | Value extraction, semantic classification, and comparison with user-stated preferences | High | P0 |
-| Recommendation Systems | Transferable ML knowledge, but no specific demonstrable implementation | Content-based matching, scoring, weighting, explainability, and uncertainty analysis | Very High | P0 |
-| Combinatorial Optimization | Foundations in algorithms and programming; limited specific application experience | Project selection considering skill coverage, effort, budget, and prerequisites | High | P0 |
-| Experimental Evaluation and Benchmarks | Strong experience in scientific research and model evaluation | Comparison between RAG, conventional chatbots, and algorithmic recommendations; sensitivity analysis | Very High | P0 |
-| Back-end Development | Python 4/5; limited experience with REST integration | FastAPI, Pydantic, contracts, error handling, and service integration | High | P0 |
-| Software Testing and Quality | Limited practical experience; automated testing rated 0/5 in the previous self-assessment | Pytest, mocks, integration tests, CI, and result validation | Very High | P0 |
-| Visualization and BI | Experience with Plotly, Pandas, and visualization tools | Streamlit, Plotly, interactive dashboards, filters, and market indicators | High | P0 |
-| Security and Privacy | Experience with Linux and infrastructure; limited practice with web applications | Data protection, session isolation, secrets management, prompt injection, and data minimization | High | P0 |
-| Docker, CI/CD, and Deployment | Previous experience with Docker and Kubernetes at WiNet | Docker Compose, GitHub Actions, logs, deployment, and reproducible VPS deployment, if feasible | High | P0 |
-| Observability and MLOps | Limited experience with application monitoring | Structured logs, latency, API usage, caching, and operational monitoring | Medium | P1 |
+**Priorities:** P0 = essential; P1 = after the Week 6 MVP works; P2 = nice to have, with no dedicated study time. The Week 1 extractor and basic logging stay in the plan even though their wider topics are P2.
+
+| Competency | Coverage in v1.5 | Professional Impact | Priority |
+|---|---|---|---|
+| LLMs and Generative AI | API integration, prompting, inference, structured outputs, caching, and cost control | High | P0 |
+| Embeddings and Information Retrieval | Embeddings, lexical and semantic search, pgvector, and hybrid search | High | P0 |
+| RAG | Ingestion, retrieval, generation, citations, abstention, and evaluation pipelines | Very High | P0 |
+| Agents and Tool Calling | LangGraph, SQL tools, workflows, execution control, and comparison with deterministic workflows | High | P0 |
+| SQL and Relational Modeling | PostgreSQL, CTEs, window functions, constraints, indexes, and analytical queries | High | P0 |
+| Data Engineering | ETL, snapshots, deduplication, idempotency, lineage, and data validation | Very High | P1 |
+| NLP and Multilabel Classification | Structured extraction, skills taxonomy, normalization, and classifier evaluation | Very High | P2 |
+| Exploratory Data Analysis and Data Science | Market analysis, skill frequency, co-occurrence, segmentation, and indicator interpretation | High | P1 |
+| Analysis of Stated Organizational Culture | Value extraction, semantic classification, and comparison with user-stated preferences | High | P1 |
+| Recommendation Systems | Content-based matching, scoring, weighting, explainability, and uncertainty analysis | Very High | P1 |
+| Combinatorial Optimization | Project selection considering skill coverage, effort, budget, and prerequisites | High | P1 |
+| Experimental Evaluation and Benchmarks | Comparison between RAG, conventional chatbots, and algorithmic recommendations; sensitivity analysis | Very High | P0 |
+| Back-end Development | FastAPI, Pydantic, contracts, error handling, and service integration | High | P0 |
+| Software Testing and Quality | Pytest and test-first development from Week 1, CI from Week 2, mocks, integration tests, and result validation | Very High | P0 |
+| Visualization and BI | Streamlit, Plotly, interactive dashboards, filters, and market indicators | High | P2 |
+| Security and Privacy | Data protection, session isolation, secrets management, prompt injection, and data minimization | High | P0 |
+| Docker, CI/CD, and Deployment | Docker Compose, GitHub Actions, logs, and cloud deployment | High | P0 |
+| Observability and MLOps | Structured logs, latency, API usage, caching, and operational monitoring | Medium | P2 |
 
 ### 2.2 Competencies That Will Remain Gaps
 
-Version 1.4 does not aim to train specialists in every area related to the project. Some competencies will continue to require further development afterward.
+Version 1.5 does not aim to train specialists in every area related to the project. Some competencies will continue to require further development afterward.
 
-| Competency | Coverage in v1.4 | Recommended Next Steps |
+| Competency | Coverage in v1.5 | Recommended Next Steps |
 |---|---|---|
 | Power BI | Not included | Independent BI project |
 | React and TypeScript | Not required for the project | Improve the interface after consolidating the back end |
@@ -73,7 +74,7 @@ Version 1.4 does not aim to train specialists in every area related to the proje
 
 ### 2.3 Expected Professional Outcome
 
-Upon completing version 1.4, the goal is for Samuel to be able to demonstrate applied competencies across four major dimensions:
+Upon completing version 1.5, the goal is for Samuel to be able to demonstrate applied competencies across four major dimensions:
 
 1. **AI Engineering:** Develop applications using LLMs, embeddings, RAG, constrained agents, APIs, and quality evaluation.
 2. **Data Science and Analytics:** Structure data, investigate patterns, analyze professional requirements, and build interpretable indicators.
@@ -88,21 +89,27 @@ The Career Intelligence Assistant should serve as practical evidence of these co
 
 | Week | Focus | Reading/design | Practice/testing | Review/evaluation | Deliverable |
 |---|---|---:|---:|---:|---|
-| 1 | LLMs, APIs, structured extraction, VPS inventory | 4 h | 8 h | 2 h | P1 — Job posting extractor |
-| 2 | Retrieval, embeddings, SQL, pgvector, capacity testing | 3 h | 9 h | 2 h | P2 — Job search |
+| 1 | LLMs, APIs, structured extraction, pytest basics | 4 h | 8 h | 2 h | P1 — Job posting extractor |
+| 2 | API integration, retrieval, embeddings, SQL, pgvector, basic CI | 3 h | 9 h | 2 h | P2 — Job search |
 | 3 | RAG, FastAPI, citations, minimum deployment test | 3 h | 9 h | 2 h | P3 — First assistant |
 | 4 | Evaluation, hybrid retrieval, and security | 3 h | 8 h | 3 h | P4 — Evaluation lab |
 | 5 | SQL tools, agents, and LangGraph | 3 h | 9 h | 2 h | P5 — Hybrid querying |
-| 6 | Integration, CI, Docker, initial VPS demo if feasible | 2 h | 8 h | 4 h | Job Intelligence MVP |
+| 6 | Integration, full CI, Docker, cloud deployment | 2 h | 8 h | 4 h | Job Intelligence MVP |
 | 7 | ETL, analytical SQL, and dashboard | 3 h | 9 h | 2 h | P6 — Technical job market |
 | 8 | NLP and stated culture | 3 h | 8 h | 3 h | P7 — Cultural intelligence |
 | 9 | Matching, skill gaps, and recommendations | 3 h | 8 h | 3 h | P8 — Career optimizer |
 | 10 | Final integration, benchmark, and publication/contingency | 2 h | 8 h | 4 h | Career Intelligence Assistant |
 | **Total** | | **29 h** | **84 h** | **27 h** | **140 h** |
 
-**Milestones:** Week 1: GitHub repository with the extractor and VPS inventory; Week 3: first demonstrable RAG system; Week 6: job intelligence MVP with API, tools, and demo; Week 10: integrated portfolio prototype. Publish each milestone without waiting for the next one. If time runs short in Week 6, prioritize tested RAG over a sophisticated UI. In the final stage, reduce the corpus or the number of cultural dimensions, but do not omit evaluation, traceability, or methodological limitations.
+**Weekly routine (2 hours a day, 14 hours a week; job searching has its own separate time):**
 
-The extended timeline is a proposal, not a mandatory calendar. Infrastructure activities are included in the already-budgeted practice/testing and review hours: a 30–45-minute inventory in Week 1; a minimum local/remote test in Weeks 2–3 (up to 2 hours total, if access and availability allow); deployment and restart/recovery testing in Week 6; and a final verification in Week 10. If deployment exceeds the budget, use the fallback and reserve 1–2 contingency weeks; do not reduce scientific evaluation just to maintain the schedule.
+- **Tests:** write them during practice hours, alongside each feature. They are not a separate phase.
+- **Labeling:** Weeks 1, 2, 4, 7, and 8 need labeled data. An LLM drafts the labels, then Samuel reviews and corrects each one and logs the corrections. Reserve time for this within practice and review hours. Never use unreviewed LLM labels to measure quality.
+- **Demo:** record a command-line or product clip of about one minute showing the week's new feature, plus a screenshot of the passing tests.
+
+**Milestones:** Week 1: GitHub repository with the extractor; Week 3: first demonstrable RAG system; Week 6: job intelligence MVP with API, tools, and demo; Week 10: integrated portfolio prototype. Publish each milestone without waiting for the next one. If time runs short in Week 6, prioritize tested RAG over a sophisticated UI. In the final stage, reduce the corpus or the number of cultural dimensions, but do not omit evaluation, traceability, or methodological limitations.
+
+The extended timeline is a proposal, not a mandatory calendar. Cloud deployment happens in Week 6. The following applies only if the VPS is chosen instead; its activities are included in the already-budgeted practice/testing and review hours: a 30–45-minute inventory in Week 1; a minimum local/remote test in Weeks 2–3 (up to 2 hours total, if access and availability allow); deployment and restart/recovery testing in Week 6; and a final verification in Week 10. If deployment exceeds the budget, use the fallback and reserve 1–2 contingency weeks; do not reduce scientific evaluation just to maintain the schedule.
 
 
 ## 4. Content, Readings, and Projects by Module
@@ -111,7 +118,7 @@ The URLs below were located or checked through web research on December 24, 2026
 
 ### Week 1 — LLM Fundamentals, Inference, and Integration
 
-**Topics:** self-attention and causal masking; encoder-only (BERT), decoder-only (GPT), and encoder-decoder architectures; tokenization, input embeddings, logits and softmax, autoregressive generation; pre-training, instruction tuning, and alignment; context window and KV cache; quantization at a conceptual level; greedy decoding, temperature, top-k, and top-p; zero-shot/few-shot prompting, roles, and message formats; the difference between valid JSON and schema-compliant output; when to use prompting, RAG, or fine-tuning; HTTP, authentication, timeouts, 429/5xx responses, and validation errors.
+**Topics:** self-attention and causal masking; encoder-only (BERT), decoder-only (GPT), and encoder-decoder architectures; tokenization, input embeddings, logits and softmax, autoregressive generation; pre-training, instruction tuning, and alignment; context window and KV cache; quantization at a conceptual level; greedy decoding, temperature, top-k, and top-p; zero-shot/few-shot prompting, roles, and message formats; the difference between valid JSON and schema-compliant output; when to use prompting, RAG, or fine-tuning; HTTP, authentication, timeouts, 429/5xx responses, and validation errors; pytest basics (assertions, fixtures, parametrization, and mocks) and the test-first cycle.
 
 **Guided readings (up to 4 hours):**
 
@@ -120,22 +127,23 @@ The URLs below were located or checked through web research on December 24, 2026
 | [The Illustrated Transformer — Jay Alammar](https://jalammar.github.io/illustrated-transformer/) | Conceptual blog post | Attention, encoder, and decoder; selective review | 25 min | 1 hour | :white_check_mark: |
 | [The Illustrated GPT-2 — Jay Alammar](https://jalammar.github.io/illustrated-gpt2/) | Conceptual blog post | Decoder-only architecture, token-by-token generation, masking, and differences from BERT | 35 min | 1 hour | :white_check_mark: |
 | [Illustrating RLHF — Hugging Face](https://huggingface.co/blog/rlhf) | Conceptual blog post | Pre-training, supervised fine-tuning, and alignment; no RLHF implementation required | 20 min | 40 min | :white_check_mark: |
-| [KV Cache Quantization — Hugging Face](https://huggingface.co/blog/kv-cache-quantization) | Technical blog post | Why attention caching and quantization affect memory usage and latency | 15 min | | |
 | [Generation Strategies — Hugging Face](https://huggingface.co/docs/transformers/generation_strategies) | Conceptual guide/documentation | Greedy decoding and sampling; experiment with parameters without copying outdated examples | 25 min | | |
 | [Introducing Structured Outputs — OpenAI](https://openai.com/index/introducing-structured-outputs-in-the-api/) | Technical post | JSON Schema, structured output, and the difference between syntax and semantics | 20 min | | |
+| [Get Started — pytest](https://docs.pytest.org/en/stable/getting-started.html) | Official tutorial | Write and run a first test; one-time block before starting P1 | 45 min | | |
 
 **P1 — Structured Job Posting Extractor**
 
-- **Input:** 15–20 job postings or authorized excerpts, with manually assigned labels for company, job title, seniority, field, skills, work arrangement, and requirements. The output should be typed JSON using Pydantic: each requirement must include textual evidence, a canonical skill/original mention, and a classification of required, desirable, or not specified. Do not fill gaps with invented information. Include the source and date, a stable ID, and an explicit field for missing information.
+- **Input:** 15–20 job postings or authorized excerpts, with human-reviewed labels (drafted by an LLM, then checked and corrected by hand) for company, job title, seniority, field, skills, work arrangement, and requirements. The output should be typed JSON using Pydantic: each requirement must include textual evidence, a canonical skill/original mention, and a classification of required, desirable, or not specified. Do not fill gaps with invented information. Include the source and date, a stable ID, and an explicit field for missing information.
+- **Build order:** (1) write a failing test for the output schema; (2) make it pass with the Pydantic model; (3) run one real job posting end to end; (4) write tests for each error case, then handle it; (5) add the cache with its test; (6) expand to 5 postings, then 15–20.
 - Implement an LLM adapter, CLI, cache, timeout handling, quota management, and schema error handling. Compare two prompts on a development subset and keep separate test examples.
-- Measure the valid JSON/schema rate and accuracy for each field against the manually assigned labels. Record the number of API calls and latency with and without caching.
-- **Tests:** successful response, unknown fields, invalid response, timeout, quota limit reached, and cache usage. Run a real smoke test with a small number of examples if the quota allows; clearly identify synthetic fixtures used in offline tests.
+- Measure the valid JSON/schema rate and accuracy for each field against the human-reviewed labels. Record the number of API calls and latency with and without caching.
+- **Tests (written before the code they cover):** successful response, empty posting, unknown fields, invalid response, timeout, quota limit reached, and cache usage. Run a real smoke test with a small number of examples if the quota allows; clearly identify synthetic fixtures used in offline tests.
 - **Deliverable:** An executable repository or folder containing a README, examples, schema, tests, and a results table. Publish it on GitHub by the end of the week.
 - **Learning criterion:** Explain encoder versus decoder architectures, the effects of temperature/top-p, and the difference between valid output format and factual correctness. Implement an integration without relying exclusively on generated code. If the API is unavailable, complete the contract using a mock and explicitly document that real-world validation remains pending.
 
 ### Week 2 — Information Retrieval, Embeddings, and Vector Databases
 
-**Topics:** document preprocessing; chunking by size, overlap, and job-posting sections; IDs, offsets, versions, and metadata; TF-IDF/BM25, dense search, embeddings, cosine similarity, inner product, and normalization; exact versus approximate search; top-k, filters, and Precision@k, Recall@k, and MRR metrics; SQL persistence, parameterized queries, and vector indexes.
+**Topics:** consuming an external REST API (pagination, timeouts, retries, and rate limits); document preprocessing; chunking by size, overlap, and job-posting sections; IDs, offsets, versions, and metadata; TF-IDF/BM25, dense search, embeddings, cosine similarity, inner product, and normalization; exact versus approximate search; top-k, filters, and Precision@k, Recall@k, and MRR metrics; SQL persistence, parameterized queries, and vector indexes; running tests automatically with GitHub Actions.
 
 **Readings (up to 3 hours):**
 
@@ -145,22 +153,26 @@ The URLs below were located or checked through web research on December 24, 2026
 | [Chunking Strategies for LLM Applications — Pinecone](https://www.pinecone.io/learn/chunking-strategies/) | Technical blog post | Chunk size, overlap, and structured chunking | 25 min |
 | [Retrieve & Re-Rank — Sentence Transformers](https://sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html) | Conceptual guide | Bi-encoders, cross-encoders, and retrieval trade-offs | 20 min |
 | [pgvector — Official README](https://github.com/pgvector/pgvector) | Practical reference | Vector types, cosine distance, filters, and indexes | 30 min |
+| [Building and Testing Python — GitHub Actions](https://docs.github.com/en/actions/tutorials/build-and-test-code/python) | Technical reference | CI with pytest, without keys or external calls | 25 min |
 
 Remaining time: select a lightweight embedding model based on its license, language support, and memory requirements; study the SQL schema and design the experiment. For implementation, use [Sentence Transformers Quickstart](https://www.sbert.net/docs/quickstart.html).
 
 **P2 — Semantic Job Search Engine**
 
+- **API integration:** collect postings from one public jobs API (for example, a company board on Greenhouse, Lever, or Ashby) after checking its terms. Handle pagination, timeouts, and limited retries, and keep the collector behind a small interface so another source can be added later. Tests use saved or synthetic responses, never live calls.
 - **Initial corpus:** approximately 20–40 authorized or synthetic job postings/statements, identified by source, URL, date, snapshot, section, and offsets. Verify redistribution permissions before publishing.
-- Implement a lexical baseline (FTS5/BM25 or TF-IDF), lightweight CPU embeddings, and exact NumPy similarity. Test two chunking strategies. Persist results to avoid recomputation.
+- Implement a lexical baseline (FTS5/BM25 or TF-IDF), lightweight CPU embeddings, and exact NumPy similarity. Use one chunking strategy, splitting by job-posting section. Persist results to avoid recomputation.
 - **Mandatory vector database lab:** store embeddings in local PostgreSQL + pgvector, perform cosine top-k search and metadata filtering, and compare the results against NumPy for a small number of queries. Use local Docker if convenient. ANN at scale is not required.
-- Define at least 20 development questions and reserve final test questions before tuning. Label sources/sections and evidence spans, not only chunk IDs, to allow fair comparison between chunking strategies.
+- Define at least 20 development questions and reserve final test questions before tuning. Label sources/sections and evidence spans, not only chunk IDs, so a second chunking strategy can be compared fairly in Week 4.
 - Create an indexing and querying CLI; return top-k results with source, section, score, and IDs. No LLM generator.
+- **Tests:** chunk sizes, overlap, and offsets; stable IDs; metadata filters; top-k order on a tiny fixture with known answers; Recall@k and MRR checked against hand-calculated examples; repeated indexing does not create duplicates.
+- **Basic CI:** run the Week 1 and Week 2 tests on every push, without API keys or external calls.
 - Compare Recall@k, MRR, Precision@k (if annotations allow), indexing time, and query time. Separate questions for which no evidence is available.
 - **Learning criterion:** Explain why lexical and semantic search retrieve different results; reproduce a vector query and an SQL query; demonstrate results from both methods using concrete questions.
 
-### Week 3 — Basic RAG, API, and Testing
+### Week 3 — Basic RAG, API, and API Testing
 
-**Topics:** the difference between parametric and external knowledge; offline ingestion/indexing, online retrieval, context assembly, token budgets, and generation; traceable citations, abstention, and limitations; REST contracts, Pydantic, FastAPI, pytest/TestClient.
+**Topics:** the difference between parametric and external knowledge; offline ingestion/indexing, online retrieval, context assembly, token budgets, and generation; traceable citations, abstention, and limitations; REST contracts, Pydantic, FastAPI, and extending the existing pytest suite to the API with TestClient.
 
 **Readings (up to 3 hours):**
 
@@ -201,10 +213,12 @@ Remaining time: specify the evaluation protocol and rubric. Optional academic re
 **P4 — RAG Evaluation Lab**
 
 - Compare baseline A (LLM without RAG), B (RAG with lexical search), C (RAG with dense search), and D (hybrid RAG with RRF). It is mandatory to implement and evaluate **B or C as a baseline, plus D**, and include A on a small subset if the quota allows. P2 already provides isolated results for lexical/dense search. Completing all four full generative evaluations is optional, depending on quota.
+- Optional, if time allows: compare section-based chunking with a second strategy.
 - Use the same model, configuration, corpus, questions, and context budget for each comparable condition. Record parameters and changes; measure cold and warm cache separately.
 - Minimum final set of 30 questions; target 40 (20 development + 20 held-out test, with answerable and unanswerable questions in each group). If only 30 are available, use 15 + 15. Do not reuse final test questions to tune prompts; freeze the set before tuning experiments.
 - Annotate the expected answer, evidence by source/span, answerability label, question type, and reason for abstention. Security cases should also be kept in a separate set.
 - Use rubric-based human evaluation as a low-cost reference. If using LLM-as-judge, validate agreement on a manually evaluated sample and document limitations; do not confuse automated judgment with ground truth.
+- **Tests:** RRF on a small hand-calculated ranking; metric functions, including empty and unanswerable cases; development and test questions never overlap; malicious instructions in a fixture do not change permitted behavior.
 - **Deliverable:** evaluation script, results in CSV/JSON, comparison report, simple ablations, and error examples.
 - **Learning criterion:** Explain the difference between retrieval quality and answer quality, identify at least three real errors, and justify an improvement. The improvement is not required to outperform the baseline; a negative result is valid when properly analyzed.
 
@@ -247,21 +261,23 @@ The Anthropic post is from 2024: use its architectural patterns, not outdated SD
 
 ### Week 6 — MVP Integration, Evaluation, CI, and Publication
 
-**Topics:** pinned versions and dependencies, Docker, deterministic CI pipeline, structured logs, separation of configuration/secrets, documentation of trade-offs, deployment, held-out evaluation, free-tier limits, and maintenance.
+**Topics:** pinned versions and dependencies, Docker, extending the Week 2 CI with integration tests and the Docker build, structured logs, separation of configuration/secrets, documentation of trade-offs, basic cloud deployment (container, environment variables, secrets, and logs), held-out evaluation, free-tier limits, and maintenance.
 
 **Readings (up to 2 hours):**
 
 | Material | Type | What to Learn | Time |
 |---|---|---|---:|
 | [Dockerfile Overview — Docker](https://docs.docker.com/build/concepts/dockerfile) | Technical reference | Packaging, reproducibility, and execution; review only what is necessary | 20 min |
-| [Building and Testing Python — GitHub Actions](https://docs.github.com/en/actions/tutorials/build-and-test-code/python) | Technical reference | CI with pytest, without keys or external calls | 25 min |
 | [Deploy for Free — Render](https://render.com/docs/free) | Operational reference | Limits, inactivity suspension, and ephemeral storage | 20 min |
 | [Spaces Overview — Hugging Face](https://huggingface.co/docs/hub/spaces-overview) | Operational reference | Distinguish compute billing, Spaces creation, and static pages | 15 min |
 | [Creating a GitHub Pages Site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site) | Operational reference | Static publication of documentation and results, not a Python backend | 15 min |
+| [KV Cache Quantization — Hugging Face](https://huggingface.co/blog/kv-cache-quantization) | Optional technical blog post | Why attention caching and quantization affect memory usage and latency | 15 min |
 
 Remaining time: delivery checklist. Prioritize reproducible execution and evaluation before trying a new hosting provider. For the VPS, selectively read [Compose in Production](https://docs.docker.com/compose/how-tos/production/) and [Docker Resource Constraints](https://docs.docker.com/engine/containers/resource_constraints/) during the practice block; Render/Spaces/Pages above are fallback references, not mandatory tasks.
 
 **Technical MVP Delivery:** Consolidate P1–P5, run the RAG held-out evaluation once after freezing the configuration, execute automated tests and a real smoke test using the available quota, document performance, package, publish, and verify access. The next stage expands the same product with market intelligence, culture, and recommendations. Reserve an additional held-out set for final integration, without tuning against results already used.
+
+**Cloud deployment:** deploy the app container to one major provider (AWS, Google Cloud, or Azure) so recruiters can open a live demo. Before creating an account, check the current free tier, whether it requires a credit card, and how to set a spending alert. If a card is not acceptable or the free tier does not fit, use the HostGator VPS or another option in Section 6.2. This replaces the VPS work rather than adding to it.
 
 **Learning criterion:** Explain the architecture, show logs/tests, reproduce execution in a clean environment, discuss limitations, demonstrate one query and one abstention, and interpret the results.
 
@@ -308,6 +324,7 @@ Remaining time: build a codebook with positive, negative, ambiguous, and absent 
 - Compare a dictionary baseline and structured LLM on an annotated sample of 20–30 excerpts, including ambiguous/negated examples and splits by company whenever possible. Each output must include dimension, stated stance (favorable, restrictive, ambiguous, or not mentioned), evidence, and review status; absence means unknown. Human review is mandatory during evaluation.
 - Measure multilabel F1, evidence precision, and errors by dimension. With a second volunteer annotator, measure agreement before resolving disagreements; if there is only one annotator, state this limitation.
 - Show prevalence by source: proportion of companies with a mention on an institutional page and proportion of job postings with a mention in the posting; never combine different denominators. Analyze differences in emphasis by field, sector, and job title for groups with sufficient support; record co-occurrence and N. Do not treat a difference as a contradiction or claim that it reflects actual practice.
+- **Tests:** negated and ambiguous excerpts; absence remains unknown; job-posting and institutional-page denominators stay separate.
 - **Deliverable:** documented taxonomy, evaluated extractor, comparative visualizations, evidence, and limitations. No psychological profiles, sensitive inferences, or scoring for employer candidate selection.
 
 ### Week 9 — Matching and Development Recommendations
@@ -476,7 +493,7 @@ A modular Python monolith with batch ingestion and separate domains for market i
 
 ### 6.1. Deployment on the HostGator VPS (1 vCPU, 2 GB RAM)
 
-The VPS already under contract is the first candidate for a demonstration, not an obligation. Its effective capacity depends on the available memory and CPU after accounting for the operating system, administration panel (if any), websites, and other services. Do not modify existing infrastructure without authorization. The project is small (50–100 job postings, 5–15 companies), but the memory used by Python processes, PyTorch/Transformers, Streamlit, and the database may be much larger than the corpus itself. Do not assume that 2 GB can support the entire stack.
+Since version 1.5, a major cloud provider is the first candidate for the demonstration (see Week 6), and this VPS is the fallback. The rest of this section applies only if the VPS is used. Its effective capacity depends on the available memory and CPU after accounting for the operating system, administration panel (if any), websites, and other services. Do not modify existing infrastructure without authorization. The project is small (50–100 job postings, 5–15 companies), but the memory used by Python processes, PyTorch/Transformers, Streamlit, and the database may be much larger than the corpus itself. Do not assume that 2 GB can support the entire stack.
 
 **Workload separation:** Development, batch ingestion, corpus embedding generation, tests, training/experiments, and heavy exploratory analysis should run on the local computer. The VPS is a serving environment: receive an authorized and indexed snapshot as a versioned artifact (without private data), execute SQL queries and retrieval, make remote LLM calls, and serve a minimal UI. Avoid local generative inference, persistent heavy PyTorch processes, a database and Streamlit competing for resources without measurement, multiple workers, and a dedicated observability stack.
 
@@ -529,9 +546,24 @@ The priority is to publish without purchasing an additional service. The offers 
 | GitHub Pages + labeled video/replay | Documentation, charts, fixed examples | Public portfolio even when the backend is offline | Does not run Python/FastAPI/LLMs. Show an actual recorded execution and authorized dataset. [Documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site). |
 | VPS upgrade (HostGator or another provider) | More complete stack | Less need to split components | Last resort, only with an authorized budget; initial estimate: 2 vCPU and 4 GB for a lightweight prototype, 4 vCPU/8 GB for more headroom, without guarantees. Evaluate cost, migration, and performance before subscribing. |
 
-**Recommended choice:** Start with a minimal deployment on HostGator, while keeping the complete PostgreSQL/pgvector and Streamlit setup in development. If the database is the bottleneck, evaluate Neon; if the UI is the bottleneck, consider Streamlit Community Cloud or lightweight HTML; if the entire backend is limited by CPU/RAM, evaluate OCI A1 if available and ARM64 is acceptable. If no free plan is stable, use a portfolio page with a recorded demonstration and reproducible local execution. Do not spend money before measuring. A paid plan or larger VPS is not a requirement for completing the study plan.
+**Recommended choice:** Start with one major cloud provider in Week 6 if its free tier and card requirements are acceptable. Otherwise, use a minimal deployment on HostGator, while keeping the complete PostgreSQL/pgvector and Streamlit setup in development. If the database is the bottleneck, evaluate Neon; if the UI is the bottleneck, consider Streamlit Community Cloud or lightweight HTML; if the entire backend is limited by CPU/RAM, evaluate OCI A1 if available and ARM64 is acceptable. If no free plan is stable, use a portfolio page with a recorded demonstration and reproducible local execution. Do not spend money before measuring. A paid plan or larger VPS is not a requirement for completing the study plan.
 
 ## 7. Testing and Security
+
+Testing starts in Week 1. For deterministic code (parsing, validation, caching, chunking, metrics, SQL), write a small failing test, make it pass, then clean up. LLM answers vary, so assess their quality through evaluation sets, not exact-match unit tests.
+
+| Week | What testing adds |
+|---|---|
+| 1 | pytest basics; schema, error handling, and cache |
+| 2 | Chunking, indexing, search, and metrics; basic CI on every push |
+| 3 | API contracts, citations, abstention, and integration tests |
+| 4 | Fusion, evaluation code, and security cases |
+| 5 | Tool selection, arguments, permissions, and limits |
+| 6 | End-to-end tests and Docker build in CI |
+| 7 | ETL, deduplication, joins, and counts |
+| 8 | Negation, ambiguity, and separation of sources |
+| 9 | Scores, constraints, and optimizer feasibility |
+| 10 | Full regression and end-to-end suite |
 
 Also test ETL quality and counts, aliases, multilabel classification, separation of cultural sources, weights/coverage, optimizer feasibility, and ranking stability. Do not log personal data; separate session state from public caches. The demo must use fictional profiles. Treat external sources as untrusted data, not instructions.
 
@@ -547,7 +579,7 @@ Treat retrieved text as data, not instructions; delimiting it helps but does not
 
 ## 8. Delivery Rules and Use of Coding Assistants
 
-A module is complete when its code, tests, and examples run; objective evidence of learning exists; decisions/limitations are recorded; and Samuel can explain the implementation without assistance. At the end of each milestone, answer in English or Portuguese:
+A module is complete when its code, tests, and examples run; tests were written alongside the code, not added at the end; objective evidence of learning exists; decisions/limitations are recorded; and Samuel can explain the implementation without assistance. At the end of each milestone, answer in English or Portuguese:
 
 1. What problem did I solve, and why did I choose this approach?
 2. What alternative did I compare, how did I measure it, and what did I discover?
@@ -558,11 +590,12 @@ Track progress using a weekly checklist. At each milestone, update the portfolio
 
 ## 9. Future Development
 
+- **Separate automation project (n8n or similar):** a daily job alert that finds new postings, scores them, updates a tracker, and sends a summary. Kept out of this project because the assistant does not need workflow automation to answer questions.
 - Lightweight neural reranking, query rewriting, and contextual retrieval, compared against the hybrid baseline.
 - More complete observability, logs, and quality/cost metrics; authentication and cloud infrastructure when necessary.
 - More robust FastAPI and CI/CD; React/TypeScript as a demo enhancement.
 - MCP and fine-tuning/LoRA only when there is a problem that justifies the technique.
-- Connect the job-posting collector already under development through independent adapters, pagination, retries, limits, and incremental integration; respect source terms. Expand only with a representative corpus and larger evaluations.
+- Extend the Week 2 collector to more sources through independent adapters and incremental integration; respect source terms. Expand only with a representative corpus and larger evaluations.
 - Explore dbt/Airflow for pipelines that genuinely require orchestration, Power BI as a separate project, longitudinal time-series analysis, clustering of job-posting profiles (without inferring personality), and OR-Tools for complex constraints.
 - Authentication, private data management, deletion/retention, and production observability only when there is a real need and a specific privacy design.
 
@@ -575,6 +608,6 @@ Track progress using a weekly checklist. At each milestone, update the portfolio
 - **1.2 (scope revision):** Detailed the motivation, 13 research/product questions, and 11 use cases, linking them to features and the benchmark; schedule and stack retained.
 - **1.3 (intermediate version):** Employability workflow, VPS, flexible adapter, and common contracts; summarized the 1.2 content.
 - **1.4:** Uses the revised 1.2 as its complete foundation; integrates an improved weekly workflow, initial contracts, and an earlier smoke test; HostGator VPS with 1 vCPU/2 GB RAM as a conditional candidate; verified free options; lightweight architecture; and capacity benchmark. Retains 10 weeks/140 hours, references, 13 questions, 11 use cases, and acceptance criteria.
+- **1.5:** Testing moved to Week 1 with a pytest block, a test-first build order for P1, and a testing step in every week; basic CI moved from Week 6 to Week 2; P0/P1/P2 priorities reassessed; LLM-drafted, human-reviewed labels; weekly demo clip; job searching kept outside the study hours; KV cache reading made optional in Week 6; external API integration added to Week 2 in place of the second chunking strategy; cloud deployment made the first choice in Week 6, with the VPS as fallback; n8n assigned to a future project. Retains 10 weeks/140 hours.
 
-**Decisions still provisional:** Actual sources and permissions, final taxonomies, weights and effort units, zero-cost provider, sample size, existing VPS configuration/services, and final hosting. Decide at the beginning of each module and test. Version 1.4 is a plan, not a software deliverable or proof of results. The VPS has not yet been accessed or tested; no purchase or configuration has been made.
-
+**Decisions still provisional:** Whether Week 6 becomes the finish line. Actual sources and permissions, final taxonomies, weights and effort units, zero-cost provider, sample size, existing VPS configuration/services, and final hosting. Decide at the beginning of each module and test. Version 1.5 is a plan, not a software deliverable or proof of results. The VPS has not yet been accessed or tested; no purchase or configuration has been made.
